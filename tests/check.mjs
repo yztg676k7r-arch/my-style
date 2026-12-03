@@ -12,6 +12,7 @@ for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)){
 }
 new vm.Script(fs.readFileSync('account.js','utf8'),{filename:'account.js'});
 new vm.Script(fs.readFileSync('shop.js','utf8'),{filename:'shop.js'});
+for(const file of ['inspiration.js','shop-profile.js']) new vm.Script(fs.readFileSync(file,'utf8'),{filename:file});
 assert.ok(fs.statSync('styles.css').size>0,'Missing stylesheet');
 JSON.parse(fs.readFileSync('manifest.webmanifest','utf8'));
 console.log('PASS: '+count+' inline scripts, account.js, manifest and required IDs');
