@@ -12,6 +12,21 @@ for (const engine of [chromium, webkit]) {
  await page.locator('[data-tab="'+tab+'"]').click();
  assert.equal(await page.locator('#'+tab).isVisible(),true,tab);
  }
+ assert.equal(await page.locator('#home details').count(),0,'Home must remain editorial');
+ await page.locator('[data-tab="discover"]').click();
+ await page.locator('#discover .widget-entry button').click();
+ assert.equal(await page.locator('#weekly').isVisible(),true);
+ await page.locator('#weekly .widget-back').click();
+ assert.equal(await page.locator('#discover').isVisible(),true);
+ await page.locator('[data-tab="hacks"]').click();
+ await page.locator('#hacks .editorial-widget').first().click();
+ assert.equal(await page.locator('#hackTools').isVisible(),true);
+ await page.locator('#hackTools .widget-back').click();
+ await page.locator('[data-tab="closet"]').click();
+ await page.locator('#closet .wardrobe-utility button').last().click();
+ assert.equal(await page.locator('#settings').isVisible(),true);
+ await page.locator('#settings button').first().click();
+ assert.equal(await page.locator('#closet').isVisible(),true);
  await page.locator('[data-tab="shop"]').click();
  await page.locator('#sfFeed').getByRole('button',{name:'♡ Merken',exact:true}).click();
  assert.equal(await page.locator('#sfFeed').getByRole('button',{name:'♥ Gemerkt',exact:true}).isDisabled(),true);
