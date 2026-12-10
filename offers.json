@@ -10,7 +10,7 @@
       "size": "42, 44",
       "imageUrl": "",
       "checkedAt": "2026-12-10",
-      "availability": "Nicht live bestätigt; Größen im Suchindex gelistet, Bestand und Preis erneut prüfen",
+      "availability": "Seite entfernt (HTTP 410 im letzten Abruf)",
       "condition": "Neu"
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.street-one.de/p/barrel-leg-hose-mit-schnallendetail/A38122010001/",
       "material": "55 % Viskose, 42 % Polyester, 3 % Elasthan",
       "size": "42, 44",
-      "imageUrl": "",
+      "imageUrl": "https://media.street-one.com/80pdp/A3812201000136E_4063049539692_5.webp",
       "checkedAt": "2026-12-10",
       "availability": "Nicht live bestätigt; Größen im Suchindex gelistet, Bestand und Preis erneut prüfen",
       "condition": "Neu"
@@ -47,7 +47,8 @@
       "imageUrl": "",
       "checkedAt": "2026-12-10",
       "availability": "Nicht live bestätigt; indexierte Händlerseite zeigt passende Größe, aktueller Onlinebestand offen",
-      "condition": "Neu"
+      "condition": "Neu",
+      "referenceImageUrl": "https://www.lovetheflamingo.com/cdn/shop/files/30407013_194008_400.jpg?v=1739801502"
     },
     {
       "name": "Zero Barrel-Hose aus Satin, schwarz",
@@ -67,7 +68,7 @@
       "size": "42, 44",
       "shop": "COS",
       "url": "https://www.cos.com/de-de/women/womenswear/trousers/barrel-leg/product/cotton-barrel-leg-utility-trousers-black-1337107001",
-      "imageUrl": "",
+      "imageUrl": "https://media.cos.com/assets/001/87/f4/87f48210680470163d48d656586eef1ad33c689c_xxl-1.jpg",
       "checkedAt": "2026-12-10",
       "availability": "Größen gelistet; Lagerbestand und Preis nicht live bestätigt",
       "material": "Baumwolle",
@@ -84,7 +85,8 @@
       "checkedAt": "2026-12-06",
       "availability": "Nicht live bestätigt; Shopindex vor 2 Wochen; beide Restbestand. Preis und Bestand erneut prüfen.",
       "material": "Lederoptik",
-      "condition": "Neu"
+      "condition": "Neu",
+      "referenceImageUrl": "https://s1.ppllstatics.com/mujerhoy/www/multimedia/202312/29/media/cortadas/falda-mangooutlet-1-piel-k2dB--650x900%40MujerHoy.jpg"
     },
     {
       "name": "Bleistiftrock mit Leder-Effekt, schwarz",
@@ -145,7 +147,7 @@
       "size": "39, 40",
       "shop": "Mango Outlet",
       "url": "https://www.mangooutlet.com/de/de/p/damen/schuhe/lederschuhe/blockabsatz-stiefel-aus-leder/17086739/99/00",
-      "imageUrl": "",
+      "imageUrl": "https://media.mango.com/is/image/punto/17086739-99-900?wid=2048",
       "checkedAt": "2026-12-06",
       "availability": "Nicht live bestätigt; Shopindex vor 3 Wochen; beide gelistet. Preis und Bestand erneut prüfen.",
       "material": "100 % Rindsleder",
