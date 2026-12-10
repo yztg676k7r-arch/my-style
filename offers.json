@@ -3,6 +3,30 @@
   "updatedAt": "2026-12-10",
   "offers": [
     {
+      "name": "Soaked in Luxury Corinne Barrel Pants, schwarz",
+      "price": 109.95,
+      "size": "44",
+      "shop": "Zalando",
+      "url": "https://www.zalando.de/soaked-in-luxury-slcorinne-barrel-pants-stoffhose-black-so921a07e-q11.html?size=44",
+      "material": "78 % Polyester, 18 % Viskose, 4 % Elasthan",
+      "imageUrl": "",
+      "checkedAt": "2026-12-10",
+      "availability": "Nicht live bestätigt; indexierte Händlerseite zeigt passende Größe, aktueller Onlinebestand offen",
+      "condition": "Neu"
+    },
+    {
+      "name": "Zero Barrel-Hose aus Satin, schwarz",
+      "price": 79.99,
+      "size": "42, 44",
+      "shop": "Manhenke",
+      "url": "https://www.manhenke.de/catalog/product/view/id/543496/s/damen-barrel-hose-aus-satin-2327-110-10004453-9105-1735928/category/963/",
+      "material": "86 % Polyester, 14 % Viskose",
+      "imageUrl": "",
+      "checkedAt": "2026-12-10",
+      "availability": "Nicht live bestätigt; indexierte Händlerseite zeigt passende Größe, aktueller Onlinebestand offen",
+      "condition": "Neu"
+    },
+    {
       "name": "COS Utility-Hose aus Baumwolle mit Barrel-Bein, schwarz",
       "price": 79,
       "size": "42, 44",
