@@ -50,15 +50,20 @@ def resolve(url, product=False):
             if typ.startswith('image/'): return candidate
         except Exception: pass
     return ''
+blocked=set()
 for name,keys in [('offers.json',['offers']),('editorial.json',['items','radar'])]:
     path=pathlib.Path(name); data=json.loads(path.read_text()); changed=False
     for key in keys:
         for item in data.get(key,[])[:30]:
             if item.get('imageUrl') or not item.get('url'): continue
+            host=urllib.parse.urlsplit(item['url']).hostname
+            if host in blocked: continue
             try:
                 image=resolve(item['url'], product=(key=='offers'))
                 if image:
                     item['imageUrl']=image; changed=True
                     print('Image found:',item.get('name',item.get('title')))
-            except Exception as e: print('Skipped:',item.get('url'),str(e))
+            except Exception as e:
+                print('Skipped:',item.get('url'),str(e))
+                if getattr(e,'code',None) in (403,429): blocked.add(host)
     if changed: path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
