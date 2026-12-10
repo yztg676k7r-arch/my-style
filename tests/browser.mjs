@@ -17,6 +17,13 @@ for (const engine of [chromium, webkit]) {
  }
  await page.locator('[data-tab="find"]').click();
  assert.equal(await page.locator('#lookUpload').count(),1);
+ await page.locator('#quickFind').fill('Barrel Hose');
+ await page.locator('#quickFindForm button[type=submit]').click();
+ await page.locator('#quickResults').getByText('Test Barrel Hose',{exact:false}).waitFor();
+ assert.equal(await page.locator('#quickResults a').count(),4);
+ await page.locator('#quickFind').fill('unbekanntes Testprodukt');
+ await page.locator('#quickFindForm button[type=submit]').click();
+ await page.locator('#quickResults').getByText('Keine aktuell geprüften Treffer',{exact:false}).waitFor();
  await page.locator('[data-tab="saved"]').click();
  assert.equal(await page.locator('#lookGallery').isVisible(),true);
  await page.locator('[data-tab="home"]').click();
