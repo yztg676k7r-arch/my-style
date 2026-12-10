@@ -3,6 +3,41 @@
   "updatedAt": "2026-12-10",
   "offers": [
     {
+      "name": "Street One Cargo Barrel Leg",
+      "price": 79.99,
+      "shop": "Modehaus.de",
+      "url": "https://www.modehaus.de/products/barrel-leg-hose-mit-aufgesetzten-taschen-809c89",
+      "size": "42, 44",
+      "imageUrl": "",
+      "checkedAt": "2026-12-10",
+      "availability": "Nicht live bestätigt; Größen im Suchindex gelistet, Bestand und Preis erneut prüfen",
+      "condition": "Neu"
+    },
+    {
+      "name": "Street One High Waist Barrel Leg schwarz",
+      "price": 69.99,
+      "shop": "Modehaus Wellner",
+      "url": "https://wellner-hameln.de/catalog/product/view/id/772067/s/high-waist-barrel-leg-hose-im-casual-fit-00010727-a381555-30001-black-70886152/category/1308/",
+      "size": "42, 44",
+      "imageUrl": "",
+      "checkedAt": "2026-12-10",
+      "availability": "Nicht live bestätigt; Größen im Suchindex gelistet, Bestand und Preis erneut prüfen",
+      "condition": "Neu"
+    },
+    {
+      "name": "Street One Barrel-Hose mit Schnallendetail schwarz",
+      "price": 49,
+      "originalPrice": 69.99,
+      "shop": "Street One",
+      "url": "https://www.street-one.de/p/barrel-leg-hose-mit-schnallendetail/A38122010001/",
+      "material": "55 % Viskose, 42 % Polyester, 3 % Elasthan",
+      "size": "42, 44",
+      "imageUrl": "",
+      "checkedAt": "2026-12-10",
+      "availability": "Nicht live bestätigt; Größen im Suchindex gelistet, Bestand und Preis erneut prüfen",
+      "condition": "Neu"
+    },
+    {
       "name": "Soaked in Luxury Corinne Barrel Pants, schwarz",
       "price": 109.95,
       "size": "44",
