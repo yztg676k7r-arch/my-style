@@ -1,5 +1,29 @@
 {
   "version": 1,
-  "updatedAt": null,
-  "items": []
+  "updatedAt": "2026-12-10",
+  "items": [
+    {
+      "title": "Copenhagen: Spiel mit Proportionen",
+      "tip": "Kombiniere einen langen, großzügig geschnittenen Mantel mit einer klaren Silhouette darunter und einem auffälligen Accessoire.",
+      "url": "https://www.vogue.de/galerie/streetstyle-looks-copenhagen-fashion-week-herbst-2026",
+      "imageUrl": ""
+    }
+  ],
+  "radar": [
+    {
+      "title": "Vogue – Copenhagen im Winter",
+      "description": "112 Streetstyle-Looks mit ungewöhnlichen Accessoires.",
+      "url": "https://www.vogue.de/galerie/streetstyle-looks-copenhagen-fashion-week-herbst-2026"
+    },
+    {
+      "title": "Harper’s Bazaar – Styling-Kontraste",
+      "description": "Sportliche Elemente, lange Mäntel und Lederjacken.",
+      "url": "https://www.harpersbazaar.com/fashion/g70225583/copenhagen-fashion-week-fall-2026-street-style-photos/"
+    },
+    {
+      "title": "British Vogue – Copenhagen Street Style",
+      "description": "Experimentelle Kombinationen und Proportionen.",
+      "url": "https://www.vogue.co.uk/gallery/copenhagen-fashion-week-street-style"
+    }
+  ]
 }
