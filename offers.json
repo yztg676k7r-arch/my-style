@@ -22,7 +22,8 @@
       "imageUrl": "",
       "checkedAt": "2026-12-10",
       "availability": "Nicht live bestätigt; Größen im Suchindex gelistet, Bestand und Preis erneut prüfen",
-      "condition": "Neu"
+      "condition": "Neu",
+      "referenceImageUrl": "https://media.street-one.com/80pdp/A3812691000136E_4063049587716_5.webp"
     },
     {
       "name": "Street One Barrel-Hose mit Schnallendetail schwarz",
@@ -99,7 +100,8 @@
       "checkedAt": "2026-12-06",
       "availability": "Nicht live bestätigt; Shopindex vor ca. 1 Monat; 42 Restbestand, 44 gelistet. Preis und Bestand erneut prüfen.",
       "material": "Lederoptik",
-      "condition": "Neu"
+      "condition": "Neu",
+      "referenceImageUrl": "https://image-resizing.booztcdn.com/mango/man77065654aw24_cblack_v99_1.webp?dpr=2.5&has_grey=1&has_webp=1&size=w400&version=7f30894a24fb59718f5f2446126df7af"
     },
     {
       "name": "Lederstiefel mit Absatz, schwarz",
@@ -138,7 +140,8 @@
       "checkedAt": "2026-12-06",
       "availability": "Nicht live bestätigt; Shopindex vor 3 Wochen; beide gelistet. Preis und Bestand erneut prüfen.",
       "material": "100 % Rindsleder",
-      "condition": "Neu"
+      "condition": "Neu",
+      "referenceImageUrl": "https://eu-images.contentstack.com/v3/assets/blt351b9b24ac05a648/bltd21b80d55874f693/657ac7ab9ed545040ad13584/BotasAltas_02_%281%29.jpg?imdensity=1&imwidth=2048&ts=1"
     },
     {
       "name": "Blockabsatz-Stiefel aus Leder",
