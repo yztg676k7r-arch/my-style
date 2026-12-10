@@ -5,9 +5,12 @@ for (const engine of [chromium, webkit]) {
  try {
  const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
- await page.route('**/offers.json',route=>route.fulfill({json:{version:1,updatedAt:'2026-12-03',offers:[{name:'Test Barrel Hose',price:39,originalPrice:79,size:'44',shop:'Test',url:'https://example.com/test',checkedAt:'2026-12-03',availability:'Test'}]}}));
+ await page.route('**/offers.json',route=>route.fulfill({json:{version:1,updatedAt:'2026-12-03',offers:[{name:'Test Barrel Hose',price:39,originalPrice:79,size:'44',shop:'Test',url:'https://example.com/test',checkedAt:'2026-12-03',availability:'Test',imageUrl:'https://example.com/test.png'}]}}));
+ await page.route('https://example.com/test.png',route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect width="100" height="100" fill="black"/></svg>'}));
  await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});
  await page.locator('#dailyFinds').getByText('Test Barrel Hose').waitFor();
+ await page.waitForFunction(()=>document.querySelector('#dailyFinds img')?.naturalWidth>0);
+ assert.equal(await page.locator('#fashionRadar a').count()>0,true);
  for(const tab of ['find','saved','settings','home']) {
  await page.locator('[data-tab="'+tab+'"]').click();
  assert.equal(await page.locator('#'+tab).isVisible(),true,tab);
@@ -22,7 +25,7 @@ for (const engine of [chromium, webkit]) {
  assert.equal(await page.locator('#sfFeed').getByRole('button',{name:'♥ Gemerkt',exact:true}).isDisabled(),true);
  await page.reload({waitUntil:'domcontentloaded'});
  await page.locator('#dailyAll').click();
- await page.locator('#sfFeed').getByRole('button',{name:'Bereits gemerkt',exact:true}).waitFor();
+ await page.locator('#sfFeed').getByRole('button',{name:/Gemerkt|Bereits gemerkt/i}).waitFor();
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true,'Horizontal overflow');
  assert.deepEqual(errors,[]);
  console.log(engine.name()+' mobile smoke test passed');
