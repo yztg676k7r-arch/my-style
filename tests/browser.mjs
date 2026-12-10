@@ -20,7 +20,7 @@ for (const engine of [chromium, webkit]) {
  await page.locator('#quickFind').fill('Barrel Hose');
  await page.locator('#quickFindForm button[type=submit]').click();
  await page.locator('#quickResults').getByText('Test Barrel Hose',{exact:false}).waitFor();
- assert.equal(await page.locator('#quickResults a').count(),4);
+ assert.equal(await page.locator('#quickResults a').count(),6);
  await page.locator('#quickFind').fill('unbekanntes Testprodukt');
  await page.locator('#quickFindForm button[type=submit]').click();
  await page.locator('#quickResults').getByText('Keine aktuell geprüften Treffer',{exact:false}).waitFor();
