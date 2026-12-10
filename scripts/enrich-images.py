@@ -79,7 +79,23 @@ def main():
         path=pathlib.Path(name); data=json.loads(path.read_text()); changed=False
         for key in keys:
             for item in data.get(key,[])[:30]:
+                # Validate already supplied images separately from the shop page.
+                for field in ('imageUrl','referenceImageUrl'):
+                    candidate=item.get(field)
+                    if not candidate: continue
+                    try:
+                        _,image_type,_=fetch(candidate,65536)
+                        if not image_type.startswith('image/'):
+                            print('Non-image response:',field,item.get('name',item.get('title')))
+                            item[field]=''; changed=True
+                        else:
+                            print('Image reachable:',field,item.get('name',item.get('title')))
+                    except Exception as err:
+                        print('Image check inconclusive:',field,item.get('name',item.get('title')),str(err))
+                        if getattr(err,'code',None) in (404,410):
+                            item[field]=''; changed=True
                 if not item.get('url') or (key!='offers' and item.get('imageUrl')): continue
+                if key=='offers' and str(item.get('availability','')).startswith('Seite entfernt'): continue
                 host=urllib.parse.urlsplit(item['url']).hostname
                 if host in blocked: continue
                 try:
@@ -105,6 +121,8 @@ def main():
                 except Exception as e:
                     print('Skipped:',item.get('url'),str(e))
                     if getattr(e,'code',None) in (403,429): blocked.add(host)
+                    if key=='offers' and getattr(e,'code',None)==410:
+                        item['availability']='Seite entfernt (HTTP 410)'; changed=True
         if changed: path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 
 if __name__=='__main__': main()
