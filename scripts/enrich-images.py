@@ -28,6 +28,22 @@ def product_images(node):
                 elif isinstance(x,dict): yield x.get('contentUrl') or x.get('url') or ''
         for key in ('@graph','mainEntity','hasVariant'):
             if key in node: yield from product_images(node[key])
+def product_variants(node):
+    if isinstance(node,list):
+        for x in node: yield from product_variants(x)
+    elif isinstance(node,dict):
+        types=node.get('@type',[])
+        if isinstance(types,str): types=[types]
+        if 'Product' in types:
+            size=node.get('size')
+            if isinstance(size,dict): size=size.get('name') or size.get('value')
+            offers=node.get('offers',[])
+            if not isinstance(offers,list): offers=[offers]
+            for offer in offers:
+                if isinstance(offer,dict) and size:
+                    yield {'size':str(size),'availability':str(offer.get('availability','')).split('/')[-1],'price':offer.get('price'),'currency':offer.get('priceCurrency'),'url':offer.get('url') or node.get('url')}
+        for key in ('@graph','mainEntity','hasVariant'):
+            if key in node: yield from product_variants(node[key])
 def fetch(url, limit=2000000):
     if urllib.parse.urlsplit(url).scheme!='https': raise ValueError('HTTPS required')
     req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; MY STYLE metadata reader)'})
@@ -41,6 +57,12 @@ def resolve(url, product=False):
     for block in p.blocks:
         try: structured.extend(product_images(json.loads(block)))
         except (ValueError,TypeError): pass
+    if product:
+        for block in p.blocks:
+            try:
+                for variant in product_variants(json.loads(block)):
+                    print('Structured variant:',json.dumps(variant,ensure_ascii=False))
+            except (ValueError,TypeError): pass
     for raw in (structured if product else structured+p.images):
         if not raw: continue
         candidate=urllib.parse.urljoin(final,raw)
