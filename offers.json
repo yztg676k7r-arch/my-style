@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-10",
   "offers": [
+    {
+      "name": "COS Utility-Hose aus Baumwolle mit Barrel-Bein, schwarz",
+      "price": 79,
+      "size": "42, 44",
+      "shop": "COS",
+      "url": "https://www.cos.com/de-de/women/womenswear/trousers/barrel-leg/product/cotton-barrel-leg-utility-trousers-black-1337107001",
+      "imageUrl": "",
+      "checkedAt": "2026-12-10",
+      "availability": "Größen gelistet; Lagerbestand und Preis nicht live bestätigt",
+      "material": "Baumwolle",
+      "condition": "Neu"
+    },
     {
       "name": "Midirock in Lederoptik, schwarz",
       "price": 30.99,
