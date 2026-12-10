@@ -73,35 +73,38 @@ def resolve(url, product=False):
             if typ.startswith('image/'): return candidate, variants
         except Exception: pass
     return '', variants
-blocked=set()
-for name,keys in [('offers.json',['offers']),('editorial.json',['items','radar'])]:
-    path=pathlib.Path(name); data=json.loads(path.read_text()); changed=False
-    for key in keys:
-        for item in data.get(key,[])[:30]:
-            if not item.get('url') or (key!='offers' and item.get('imageUrl')): continue
-            host=urllib.parse.urlsplit(item['url']).hostname
-            if host in blocked: continue
-            try:
-                image, variants=resolve(item['url'], product=(key=='offers'))
-                if image and image!=item.get('imageUrl'):
-                    item['imageUrl']=image; changed=True
-                    print('Image found:',item.get('name',item.get('title')))
-                if key=='offers':
-                    # Only explicit size-specific EUR offers; never infer stock from aggregate offers.
-                    wanted=set(re.findall(r'(?<!\d)(?:39|40|42|44)(?!\d)',str(item.get('size',''))))
-                    valid=[]
-                    for v in variants:
-                        if v['size'].strip() not in wanted or v['currency']!='EUR' or v['availability']!='InStock': continue
-                        try: price=float(v['price'])
-                        except (ValueError,TypeError): continue
-                        if math.isfinite(price) and price>0: valid.append((v['size'].strip(),price))
-                    # Shipping is not established by generic structured metadata.
-                    # Preserve confirmed status only when the independent research has verified it.
-                    if valid and image:
-                        print('Stock evidence:',item.get('name'),valid)
-                        item['stockEvidence']={'sizes':sorted(set(v[0] for v in valid)),'prices':sorted(set(v[1] for v in valid)),'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()}
-                        changed=True
-            except Exception as e:
-                print('Skipped:',item.get('url'),str(e))
-                if getattr(e,'code',None) in (403,429): blocked.add(host)
-    if changed: path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+def main():
+    blocked=set()
+    for name,keys in [('offers.json',['offers']),('editorial.json',['items','radar'])]:
+        path=pathlib.Path(name); data=json.loads(path.read_text()); changed=False
+        for key in keys:
+            for item in data.get(key,[])[:30]:
+                if not item.get('url') or (key!='offers' and item.get('imageUrl')): continue
+                host=urllib.parse.urlsplit(item['url']).hostname
+                if host in blocked: continue
+                try:
+                    image, variants=resolve(item['url'], product=(key=='offers'))
+                    if image and image!=item.get('imageUrl'):
+                        item['imageUrl']=image; changed=True
+                        print('Image found:',item.get('name',item.get('title')))
+                    if key=='offers':
+                        # Only explicit size-specific EUR offers; never infer stock from aggregate offers.
+                        wanted=set(re.findall(r'(?<!\d)(?:39|40|42|44)(?!\d)',str(item.get('size',''))))
+                        valid=[]
+                        for v in variants:
+                            if v['size'].strip() not in wanted or v['currency']!='EUR' or v['availability']!='InStock': continue
+                            try: price=float(v['price'])
+                            except (ValueError,TypeError): continue
+                            if math.isfinite(price) and price>0: valid.append((v['size'].strip(),price))
+                        # Shipping is not established by generic structured metadata.
+                        # Preserve confirmed status only when the independent research has verified it.
+                        if valid and image:
+                            print('Stock evidence:',item.get('name'),valid)
+                            item['stockEvidence']={'sizes':sorted(set(v[0] for v in valid)),'prices':sorted(set(v[1] for v in valid)),'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+                            changed=True
+                except Exception as e:
+                    print('Skipped:',item.get('url'),str(e))
+                    if getattr(e,'code',None) in (403,429): blocked.add(host)
+        if changed: path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+
+if __name__=='__main__': main()
