@@ -3,6 +3,44 @@
   "updatedAt": "2026-12-10",
   "offers": [
     {
+      "name": "Khei – asymmetrisches Jersey-Shirt schwarz",
+      "price": 67.5,
+      "originalPrice": 135,
+      "size": "M: Brustweite 70 cm, Länge 59 cm; XL: 76 cm, 64 cm",
+      "shop": "SELECT Mode Online",
+      "url": "https://www.select-mode-online.de/Asymmetrisches-T-Shirt-Schwarz-26.1-KHJ115/26.1-KHJ115-KH126-Black-XXXL",
+      "material": "95% Baumwolle, 5% Elasthan",
+      "imageUrl": "",
+      "availability": "Größen laut Produktseite; Bestand und Preis im Shop prüfen",
+      "checkedAt": "2026-12-10",
+      "condition": "Neu"
+    },
+    {
+      "name": "Studio B3 – Oversize Leinenmantel SUMMO schwarz",
+      "price": 148,
+      "originalPrice": 370,
+      "size": "M, L gelistet; M Rückenweite 75 cm, Länge 122 cm",
+      "shop": "SELECT Mode Online",
+      "url": "https://www.select-mode-online.de/Oversize-Leinenmantel-Schwarz-SUMMO/SUMMO-Black-M",
+      "material": "100% Leinen",
+      "imageUrl": "",
+      "availability": "Größen gelistet; Bestand und Preis im Shop prüfen",
+      "checkedAt": "2026-12-10",
+      "condition": "Neu"
+    },
+    {
+      "name": "Oh My Bag – LARA Hobo-Tasche Bordeaux",
+      "price": 89,
+      "size": "31 × 17 × 11 cm",
+      "shop": "Oh My Bag",
+      "url": "https://www.ohmybag.com/products/sac-hobo-cuir-graine-daim-nubuck-lara-bordeaux",
+      "material": "Rindsleder, genarbt und Velours",
+      "imageUrl": "https://www.ohmybag.com/cdn/shop/files/sac-hobo-cargo-camera-bag-anneau-cuir-graine-nubuck-daim-bordeaux-facing_1300.webp?v=1788434364&width=1946",
+      "availability": "Produktseite meldet auf Lager; Versand nach Deutschland und Bildabruf noch prüfen",
+      "checkedAt": "2026-12-10",
+      "condition": "Neu"
+    },
+    {
       "name": "Street One Cargo Barrel Leg",
       "price": 79.99,
       "shop": "Modehaus.de",
