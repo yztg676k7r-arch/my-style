@@ -5,11 +5,14 @@ for (const engine of [chromium, webkit]) {
  try {
  const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
- await page.route('**/offers.json',route=>route.fulfill({json:{version:1,updatedAt:'2026-12-03',offers:[{name:'Test Barrel Hose',price:39,originalPrice:79,size:'44',shop:'Test',url:'https://example.com/test',checkedAt:new Date().toISOString(),availability:'Bestätigt verfügbar',imageUrl:'https://example.com/test.png'}]}}));
+ await page.route('**/offers.json',route=>route.fulfill({json:{version:1,updatedAt:'2026-12-03',offers:[{name:'Test Barrel Hose',price:39,originalPrice:79,size:'44',shop:'Test',url:'https://example.com/test',checkedAt:new Date().toISOString(),availability:'Bestätigt verfügbar',imageUrl:'https://example.com/test.png'},{name:'Test Referenzjacke',price:49,size:'44',url:'https://example.com/ref',checkedAt:new Date().toISOString(),availability:'Unbestätigt',referenceImageUrl:'https://example.com/test.png'},{name:'Test Defektes Bild',price:29,size:'42',url:'https://example.com/broken',checkedAt:new Date().toISOString(),availability:'Unbestätigt',imageUrl:'https://example.com/broken.png'}]}}));
  await page.route('https://example.com/test.png',route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect width="100" height="100" fill="black"/></svg>'}));
+ await page.route('https://example.com/broken.png',route=>route.abort());
  await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});
  await page.locator('#dailyFinds').getByText('Test Barrel Hose').waitFor();
  await page.waitForFunction(()=>document.querySelector('#dailyFinds img')?.naturalWidth>0);
+ await page.locator('#dailyFinds a').filter({hasText:'Test Referenzjacke'}).getByText('Stilbeispiel · ähnliches Produkt').waitFor();
+ await page.locator('#dailyFinds a').filter({hasText:'Test Defektes Bild'}).getByText('Stilillustration').waitFor();
  assert.equal(await page.locator('#fashionRadar a').count()>0,true);
  for(const tab of ['find','saved','settings','home']) {
  await page.locator('[data-tab="'+tab+'"]').click();
@@ -28,7 +31,7 @@ for (const engine of [chromium, webkit]) {
  assert.equal(await page.locator('#lookGallery').isVisible(),true);
  await page.locator('[data-tab="home"]').click();
  await page.locator('#dailyAll').click();
- await page.locator('#sfFeed').getByRole('button',{name:'♡ Merken',exact:true}).click();
+ await page.locator('#sfFeed').getByRole('button',{name:'♡ Merken',exact:true}).first().click();
  assert.equal(await page.locator('#sfFeed').getByRole('button',{name:'♥ Gemerkt',exact:true}).isDisabled(),true);
  await page.reload({waitUntil:'domcontentloaded'});
  await page.locator('#dailyAll').click();
