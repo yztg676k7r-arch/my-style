@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "offers": [
+    {
+      "name": "Silver Matrix – strukturierter Edelstahl-Armreif",
+      "price": 19.95,
+      "originalPrice": null,
+      "size": "Innendurchmesser 6 cm",
+      "shop": "Bijou Brigitte",
+      "url": "https://www.bijou-brigitte.com/waterproof/edelstahlschmuck/edelstahlarmbaender/armreif-silver-matrix-110747516",
+      "imageUrl": "",
+      "checkedAt": "2026-12-11",
+      "availability": "Unbestätigt: Händlerseite im Index vor 2 Wochen versandbereit; Deutschlandversand 3,95 €; Livebestand offen",
+      "material": "Edelstahl, silberfarben",
+      "condition": "Neu"
+    },
     {
       "name": "Khei – asymmetrisches Jersey-Shirt schwarz",
       "price": 67.5,
@@ -38,17 +51,6 @@
       "imageUrl": "https://www.ohmybag.com/cdn/shop/files/sac-hobo-cargo-camera-bag-anneau-cuir-graine-nubuck-daim-bordeaux-facing_1300.webp?v=1788434364&width=1920",
       "availability": "Produktseite meldet auf Lager; Versand nach Deutschland und Bildabruf noch prüfen",
       "checkedAt": "2026-12-10",
-      "condition": "Neu"
-    },
-    {
-      "name": "Street One Cargo Barrel Leg",
-      "price": 79.99,
-      "shop": "Modehaus.de",
-      "url": "https://www.modehaus.de/products/barrel-leg-hose-mit-aufgesetzten-taschen-809c89",
-      "size": "42, 44",
-      "imageUrl": "",
-      "checkedAt": "2026-12-10",
-      "availability": "Seite entfernt (HTTP 410 im letzten Abruf)",
       "condition": "Neu"
     },
     {
