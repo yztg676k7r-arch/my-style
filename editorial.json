@@ -1,44 +1,32 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "items": [
     {
-      "title": "Tokyo: Schwarz mit Struktur",
-      "tip": "Kombiniere matte und glänzende schwarze Materialien und setze auf unterschiedliche Volumen statt zusätzliche Farben.",
-      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-shows-in-tokyo",
-      "imageUrl": "https://assets.vogue.com/photos/6a9c74f651a82ff3eb36829f/16:9/w_1280,c_limit/tokyofashionweek_SS27_STREETSTYLE_DAY6_momoangela_21.jpg"
-    },
-    {
-      "title": "Copenhagen: Spiel mit Proportionen",
-      "tip": "Kombiniere einen langen, großzügig geschnittenen Mantel mit einer klaren Silhouette darunter und einem auffälligen Accessoire.",
-      "url": "https://www.vogue.de/galerie/streetstyle-looks-copenhagen-fashion-week-herbst-2026",
-      "imageUrl": "https://media.vogue.de/photos/697c9971c24c19a759d2ff95/16:9/w_1280,c_limit/CPHFW_FW26_STREETSTYLE_DAY3_MARIAROGERSDOTTER_004.jpg"
+      "title": "Lederhandschuhe als sichtbares Statement",
+      "tip": "Ziehe lange schwarze Lederhandschuhe über die Ärmel eines olivfarbenen Blazers. Ein schmaler Gürtel und markante Ohrringe ergänzen den Look.",
+      "url": "https://www.vogue.de/artikel/lederhandschuhe-accessoire-herbst-trend-styling",
+      "imageUrl": "https://media.vogue.de/photos/6af2ec81586052dd97126b2c/2:3/w_2560,c_limit/2297066174"
     }
   ],
   "radar": [
     {
-      "title": "Tokyo – monochrom mit Charakter",
-      "description": "Schwarz und Braun, ungewöhnliche Silhouetten und japanischer Streetstyle.",
-      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-shows-in-tokyo",
-      "imageUrl": "https://assets.vogue.com/photos/6a9c74f651a82ff3eb36829f/16:9/w_1280,c_limit/tokyofashionweek_SS27_STREETSTYLE_DAY6_momoangela_21.jpg"
+      "title": "VOGUE – Midirock und Stiefel",
+      "description": "Dunkle Midiröcke mit hohen Stiefeln und kontrastierenden Oberteilen.",
+      "url": "https://www.vogue.de/artikel/stiefel-und-midirock-so-gelingt-die-trend-kombination-im-herbst-winter-2026",
+      "imageUrl": "https://media.vogue.de/photos/6ad725fc5c783516a36f02f0/2:3/w_2560,c_limit/GettyImages-2298309232.jpg"
     },
     {
-      "title": "Paris – Streetstyle im Herbst",
-      "description": "Neue Kombinationen und Styling-Ideen aus Paris.",
-      "url": "https://www.harpersbazaar.com/fashion/trends/a73981821/spring-2027-paris-fashion-week-street-style-trends/",
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/e6f75cc5-830c-411d-91dc-6fea5f4e0c73.gif?crop=1xw:0.889046941679xh;center,top&resize=1200:*"
+      "title": "ELLE – skulpturale Schultern und Drapierungen",
+      "description": "Runway-Inspiration für XL-Schultern, architektonische Schnitte und Layering.",
+      "url": "https://www.elle.de/fashion-mode/modetrends-herbst-winter",
+      "imageUrl": "https://static.elle.de/0x0:1320x1320/2560x2560/images/2026-05/modetrends-herbst-winter-2026-2027-stella-mccartney-f26-010.jpg"
     },
     {
-      "title": "Winter – Layering ohne Langeweile",
-      "description": "Saisonale Outfitideen für kalte Tage.",
-      "url": "https://www.harpersbazaar.com/fashion/trends/a74314163/best-winter-outfits/",
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/4faa94c4-0c19-4561-b551-972c6cbd2db9.jpg?crop=1xw:0.889xh;0xw,0.037xh&resize=1200:*"
-    },
-    {
-      "title": "Harper’s Bazaar – Styling-Kontraste",
-      "description": "Sportliche Elemente, lange Mäntel und Lederjacken.",
-      "url": "https://www.harpersbazaar.com/fashion/g70225583/copenhagen-fashion-week-fall-2026-street-style-photos/",
-      "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/0202-cphss-00-698118813171e.jpg?crop=0.970xw:0.860xh;0.0192xw,0.0427xh&resize=1200:*"
+      "title": "VOGUE – Uggs und Baggy Jeans",
+      "description": "Entspannter Winter-Streetstyle mit weiten Jeans, Lederjacken und großen Schals.",
+      "url": "https://www.vogue.de/artikel/uggs-baggy-jeans-kombinieren-winter-2026",
+      "imageUrl": "https://media.vogue.de/photos/6b1130b02a2809960c9e7da4/2:3/w_2560,c_limit/2199840118"
     }
   ]
 }
